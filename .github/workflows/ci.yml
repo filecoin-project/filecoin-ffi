@@ -84,10 +84,10 @@ jobs:
         runner:
           - name: "linux-x86_64"
             machine: >-
-              runs-on=${{ github.run_id }}-${{ github.run_attempt }}-x64/env=production/cpu=8/ram=16/family=c6a+c7a/image=ubuntu24-full-x64/volume=64gb:gp3
+              runs-on=${{ github.run_id }}-${{ github.run_attempt }}-x64/env=production/cpu=8/ram=16/family=c7a.2xlarge/image=ubuntu24-full-x64/volume=64gb:gp3
           - name: "linux-arm64"
             machine: >-
-              runs-on=${{ github.run_id }}-${{ github.run_attempt }}-arm64/env=production/cpu=8/ram=16/family=c7g+c8g/image=ubuntu24-full-arm64/volume=64gb:gp3
+              runs-on=${{ github.run_id }}-${{ github.run_attempt }}-arm64/env=production/cpu=8/ram=16/family=c8gd.2xlarge/image=ubuntu24-full-arm64/volume=64gb:gp3
           - name: "macos-latest"
             machine: 'macos-latest'
       fail-fast: false
