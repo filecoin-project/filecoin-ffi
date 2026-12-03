@@ -84,10 +84,10 @@ jobs:
         runner:
           - name: "linux-x86_64"
             machine: >-
-              runs-on=${{ github.run_id }}-${{ github.run_attempt }}-x64/env=production/cpu=8/ram=16/family=c6a+c7a/image=ubuntu24-full-x64/volume=64gb:gp3
+              runs-on=${{ github.run_id }}-${{ github.run_attempt }}-x64/env=production/cpu=8/ram=16/family=c6a+c7a/image=ubuntu24-gpu-x64/volume=64gb:gp3
           - name: "linux-arm64"
             machine: >-
-              runs-on=${{ github.run_id }}-${{ github.run_attempt }}-arm64/env=production/cpu=8/ram=16/family=c7g+c8g/image=ubuntu24-full-arm64/volume=64gb:gp3
+              runs-on=${{ github.run_id }}-${{ github.run_attempt }}-arm64/env=production/cpu=8/ram=16/family=c7g+c8g/image=ubuntu24-gpu-arm64/volume=64gb:gp3
           - name: "macos-latest"
             machine: 'macos-latest'
       fail-fast: false
@@ -97,6 +97,8 @@ jobs:
         with:
           submodules: recursive
       - uses: ./.github/actions/configure-environment
+        with:
+          skip-cuda-install: ${{ runner.os == 'Linux' }}
       - if: github.event.inputs.ref != ''
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
