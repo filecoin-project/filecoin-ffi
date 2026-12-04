@@ -83,9 +83,11 @@ jobs:
       matrix:
         runner:
           - name: "linux-x86_64"
-            machine: ["self-hosted", "linux", "x64", "4xlarge"]
+            machine: >-
+              runs-on=${{ github.run_id }}-${{ github.run_attempt }}-x64/env=production/cpu=8/ram=16/family=c7a.2xlarge/image=ubuntu24-full-x64/volume=64gb:gp3
           - name: "linux-arm64"
-            machine: ["self-hosted", "linux", "arm64", "4xlarge"]
+            machine: >-
+              runs-on=${{ github.run_id }}-${{ github.run_attempt }}-arm64/env=production/cpu=8/ram=16/family=c8gd.2xlarge/image=ubuntu24-full-arm64/volume=64gb:gp3
           - name: "macos-latest"
             machine: 'macos-latest'
       fail-fast: false
