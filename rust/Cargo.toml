@@ -26,7 +26,7 @@ bls-signatures = { version = "0.15.0", default-features = false, features = [
   "blst",
 ] }
 blstrs = "0.7"
-filepath = "0.1.3"
+filepath = "0.2.0"
 group = "0.13"
 libc = "0.2.171"
 log = "0.4.27"
