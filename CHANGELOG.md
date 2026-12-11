@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- FVM 4.9.1, 3.15.1 and 2.13.1, on wasmtime 48.0.10 (fixes RUSTSEC-2026-0566 to RUSTSEC-2026-0573). The FVM's engine configuration doesn't reach the affected code.
+- Support network version 30 with FVM 4.10.0.
+- FVM 4.10.0, 3.15.1 and 2.13.1 use Wasmtime 48.0.11, which includes the fixes for RUSTSEC-2026-0566 to RUSTSEC-2026-0573. The FVM's engine configuration doesn't reach the affected code.
 
 ## 1.39.0
 
