@@ -4,8 +4,8 @@ go 1.26.0
 
 require (
 	github.com/filecoin-project/go-address v1.2.0
-	github.com/filecoin-project/go-fil-commcid v0.3.1
-	github.com/filecoin-project/go-state-types v0.20.0-rc1
+	github.com/filecoin-project/go-fil-commcid v0.4.1
+	github.com/filecoin-project/go-state-types v0.20.0-rc2
 	github.com/ipfs/boxo v0.43.0
 	github.com/ipfs/go-block-format v0.2.4
 	github.com/ipfs/go-cid v0.6.2
